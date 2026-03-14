@@ -24,5 +24,9 @@
     "nodemon": "^2.0.20",
     "request": "^2.88.2",
     "wiki-infobox-parser": "^0.1.11"
-  }
+  },
+  "scripts": {
+   "test:unit": "jest tests/unit",
+   "test:integration": "jest tests/integration"
+ }
 }
